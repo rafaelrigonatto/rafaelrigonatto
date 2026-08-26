@@ -48,6 +48,6 @@ Meu objetivo é continuar evoluindo como desenvolvedor e construir soluções te
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/rafael-rigonato-software-ia/)
 
-[![Gmail](https://img.shields.io/badge/Gmail-Contato-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](rafaelrigonatto@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-Contato-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:rafaelrigonatto@gmail.com)
 
 ---
