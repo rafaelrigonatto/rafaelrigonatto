@@ -2,7 +2,7 @@
 
 ### Desenvolvedor de Software em formação 🚀
 
-Sou Formado em de **Engenharia de Software**, com interesse em desenvolvimento de sistemas, programação e Inteligência Artificial.
+Sou Formado em **Turismo**, **Técnico em Administração** e **Engenharia de Software**, com interesse em fazer a transição para a área da Tecnologia em desenvolvimento de sistemas, programação e Inteligência Artificial.
 
 Atualmente estou aprimorando meus conhecimentos em **Python, HTML, CSS e desenvolvimento Web**, buscando transformar conhecimentos teóricos em projetos práticos.
 
