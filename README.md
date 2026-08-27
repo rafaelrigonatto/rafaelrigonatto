@@ -1,5 +1,9 @@
 # Olá! Eu sou Rafael Rigonatto 👋
 
+Trabalho em empresa de Serviços de Segurança Privada, e Serviços de Facilities e Tecnologia.
+Atualmente atuo na área de Licitações e contratos, na participação de Pregões Eletrônicos de do Setor Público em diversas plataformas governamentais.
+
+
 ### Desenvolvedor de Software em formação 🚀
 
 Sou Formado em **Turismo**, **Técnico em Administração** e **Engenharia de Software**, com interesse em fazer a transição para a área da Tecnologia em desenvolvimento de sistemas, programação e Inteligência Artificial.
